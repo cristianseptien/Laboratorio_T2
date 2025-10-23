@@ -1,0 +1,16 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2/Laboratorio_FPGA.vhd
+source_file = 1, C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2/Waveform.vwf
+source_file = 1, C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2/db/Laboratorio_FPGA.cbx.xml
+source_file = 1, c:/altera/13.0sp1/quartus/libraries/vhdl/ieee/prmtvs_b.vhd
+source_file = 1, c:/altera/13.0sp1/quartus/libraries/vhdl/ieee/prmtvs_p.vhd
+source_file = 1, c:/altera/13.0sp1/quartus/libraries/vhdl/ieee/timing_b.vhd
+source_file = 1, c:/altera/13.0sp1/quartus/libraries/vhdl/ieee/timing_p.vhd
+design_name = Laboratorio_FPGA
+instance = comp, \COUT~output , COUT~output, Laboratorio_FPGA, 1
+instance = comp, \S~output , S~output, Laboratorio_FPGA, 1
+instance = comp, \A~input , A~input, Laboratorio_FPGA, 1
+instance = comp, \B~input , B~input, Laboratorio_FPGA, 1
+instance = comp, \Cin~input , Cin~input, Laboratorio_FPGA, 1
+instance = comp, \COUT~0 , COUT~0, Laboratorio_FPGA, 1
+instance = comp, \S~0 , S~0, Laboratorio_FPGA, 1

@@ -1,0 +1,43 @@
+|Bloque_Parte_B
+R0 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+A0 => inst2.IN0
+A0 => inst3.IN0
+pin_name4 => inst2.IN1
+pin_name4 => inst5.IN1
+R1 <= Laboratorio_FPGA:inst.S
+pin_name3 => inst3.IN1
+pin_name3 => inst4.IN1
+A1 => inst5.IN0
+A1 => inst4.IN0
+R3 <= Laboratorio_FPGA:inst1.S
+R4 <= Laboratorio_FPGA:inst1.COUT
+
+
+|Bloque_Parte_B|Laboratorio_FPGA:inst
+A => SIG3.IN0
+A => SIG4.IN0
+A => S.IN1
+B => SIG1.IN0
+B => SIG2.IN0
+B => SIG3.IN1
+Cin => SIG1.IN1
+Cin => SIG2.IN1
+Cin => SIG4.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_B|Laboratorio_FPGA:inst1
+A => SIG3.IN0
+A => SIG4.IN0
+A => S.IN1
+B => SIG1.IN0
+B => SIG2.IN0
+B => SIG3.IN1
+Cin => SIG1.IN1
+Cin => SIG2.IN1
+Cin => SIG4.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+
+
