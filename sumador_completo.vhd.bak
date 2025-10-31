@@ -1,4 +1,0 @@
--- PARTE A: Implementación de un circuito combinacional en FPGA.
-library ieee;
-use ieee.std_logic_1164.all;
-entity circuito_combinacional_1 is

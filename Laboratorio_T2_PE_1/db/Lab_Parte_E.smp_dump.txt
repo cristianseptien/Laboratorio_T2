@@ -1,0 +1,10 @@
+
+State Machine - |Parte_E|fstate
+Name fstate.D3 fstate.D7 fstate.D4 fstate.D2 fstate.D6 fstate.D5 fstate.D1 
+fstate.D1 0 0 0 0 0 0 0 
+fstate.D5 0 0 0 0 0 1 1 
+fstate.D6 0 0 0 0 1 0 1 
+fstate.D2 0 0 0 1 0 0 1 
+fstate.D4 0 0 1 0 0 0 1 
+fstate.D7 0 1 0 0 0 0 1 
+fstate.D3 1 0 0 0 0 0 1 

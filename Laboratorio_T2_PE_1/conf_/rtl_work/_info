@@ -1,0 +1,75 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PE\conf_
+Eparte_e
+Z1 w1761343392
+Z2 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z3 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z4 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PE\conf_
+Z5 8C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PE/Parte_E.vhd
+Z6 FC:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PE/Parte_E.vhd
+l0
+L21
+V8zf?eVe0LX<MiY2U;PV>L1
+Z7 OV;C;10.1d;51
+31
+Z8 !s108 1761357038.231000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PE/Parte_E.vhd|
+Z10 !s107 C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PE/Parte_E.vhd|
+Z11 o-93 -work work -O0
+Z12 tExplicit 1
+!s100 79RIgKXFELBRBoS1VliBi2
+!i10b 1
+Abehavior
+R2
+R3
+DEx4 work 7 parte_e 0 22 8zf?eVe0LX<MiY2U;PV>L1
+l37
+L33
+V7L0g]XKodWGMfYJ1g;5M^0
+R7
+31
+R8
+R9
+R10
+R11
+R12
+!s100 ko>55k0XWQFMSY4NEBlSc1
+!i10b 1
+Eparte_e_test_bench
+Z13 w1761347575
+R2
+R3
+R4
+Z14 8C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PE/Parte_E_test_bench.vhd
+Z15 FC:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PE/Parte_E_test_bench.vhd
+l0
+L5
+VQg:Uk[d2MfUz:BhUUlEMA2
+!s100 j8USJT4XMAHTlc[1=S<N:1
+R7
+31
+!i10b 1
+Z16 !s108 1761357038.354000
+Z17 !s90 -reportprogress|300|-93|-work|work|C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PE/Parte_E_test_bench.vhd|
+Z18 !s107 C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PE/Parte_E_test_bench.vhd|
+R11
+R12
+Amaq_est
+R2
+R3
+DEx4 work 18 parte_e_test_bench 0 22 Qg:Uk[d2MfUz:BhUUlEMA2
+l31
+L8
+VM7Z9;7dK7_GK<]nTLKnJ`0
+!s100 [U5b:kXZXPFlT0mAmSncU0
+R7
+31
+!i10b 1
+R16
+R17
+R18
+R11
+R12

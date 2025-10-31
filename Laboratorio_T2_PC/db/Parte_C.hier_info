@@ -1,0 +1,165 @@
+|Bloque_Parte_C
+M0 <= LPM_FF:inst12.q[0]
+CLK => LPM_FF:inst12.clock
+CLK => LPM_FF:inst13.clock
+CLK => LPM_FF:inst2.clock
+CLK => LPM_FF:inst15.clock
+CLK => LPM_FF:inst14.clock
+CLK => LPM_FF:inst1.clock
+CLK => LPM_FF:inst16.clock
+CLK => LPM_FF:inst17.clock
+B0 => LPM_FF:inst13.data[0]
+A0 => LPM_FF:inst2.data[0]
+M1 <= LPM_FF:inst15.q[0]
+A1 => LPM_FF:inst14.data[0]
+B1 => LPM_FF:inst1.data[0]
+M2 <= LPM_FF:inst16.q[0]
+M3 <= LPM_FF:inst17.q[0]
+
+
+|Bloque_Parte_C|LPM_FF:inst12
+data[0] => dffs[0].DATAIN
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|LPM_FF:inst13
+data[0] => dffs[0].DATAIN
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|LPM_FF:inst2
+data[0] => dffs[0].DATAIN
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|LPM_FF:inst15
+data[0] => dffs[0].DATAIN
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|Laboratorio_FPGA:inst
+A => SIG3.IN0
+A => SIG4.IN0
+A => S.IN1
+B => SIG1.IN0
+B => SIG2.IN0
+B => SIG3.IN1
+Cin => SIG1.IN1
+Cin => SIG2.IN1
+Cin => SIG4.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|LPM_FF:inst14
+data[0] => dffs[0].DATAIN
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|LPM_FF:inst1
+data[0] => dffs[0].DATAIN
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|LPM_FF:inst16
+data[0] => dffs[0].DATAIN
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|Laboratorio_FPGA:inst7
+A => SIG3.IN0
+A => SIG4.IN0
+A => S.IN1
+B => SIG1.IN0
+B => SIG2.IN0
+B => SIG3.IN1
+Cin => SIG1.IN1
+Cin => SIG2.IN1
+Cin => SIG4.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|LPM_FF:inst17
+data[0] => dffs[0].DATAIN
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Bloque_Parte_C|Laboratorio_FPGA:inst6
+A => SIG3.IN0
+A => SIG4.IN0
+A => S.IN1
+B => SIG1.IN0
+B => SIG2.IN0
+B => SIG3.IN1
+Cin => SIG1.IN1
+Cin => SIG2.IN1
+Cin => SIG4.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+
+

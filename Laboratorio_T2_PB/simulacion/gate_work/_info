@@ -1,0 +1,61 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PB\simulacion
+vBloque_Parte_B
+I2TBW:E^8A?8?d5i>NP<W[2
+VDMgL5NU?L]4hYN1k]:EP92
+Z1 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PB\simulacion
+w1761845548
+8Parte_B.vo
+FParte_B.vo
+L0 31
+Z2 OV;L;10.1d;51
+r1
+31
+o-vlog01compat -work work -O0
+n@bloque_@parte_@b
+!i10b 1
+!s100 @f9=OP@8:TYL01lYK^BDg3
+!s85 0
+!s108 1761846540.156000
+!s107 Parte_B.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|Parte_B.vo|
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+. -O0
+Eparte_b_test_bench
+Z3 w1761085426
+Z4 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z5 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+R1
+Z6 8C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PB/Parte_B_test_bench.vhd
+Z7 FC:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PB/Parte_B_test_bench.vhd
+l0
+L6
+VO0Pg5JF>9NBWah;h;U8DD3
+!s100 P2T:KQ_F>WH>4EY>cJR@j3
+Z8 OV;C;10.1d;51
+31
+!i10b 1
+Z9 !s108 1761846540.242000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PB/Parte_B_test_bench.vhd|
+Z11 !s107 C:/Users/crist/Documents/academico/Tecnicas y dispositivos digitales 2/Proyectos_Quartus_2/Laboratorio_T2_PB/Parte_B_test_bench.vhd|
+Z12 o-93 -work work -O0
+Z13 tExplicit 1
+Amultiplicador
+R4
+R5
+DEx4 work 18 parte_b_test_bench 0 22 O0Pg5JF>9NBWah;h;U8DD3
+l37
+L10
+VCZ2llJ_:H[BMU?D:E8BkU0
+!s100 cdYVEOIK@VZ]NcI@;]MCK2
+R8
+31
+!i10b 1
+R9
+R10
+R11
+R12
+R13

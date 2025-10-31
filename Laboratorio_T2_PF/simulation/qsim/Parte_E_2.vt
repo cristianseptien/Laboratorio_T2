@@ -1,0 +1,569 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// *****************************************************************************
+// This file contains a Verilog test bench with test vectors .The test vectors  
+// are exported from a vector file in the Quartus Waveform Editor and apply to  
+// the top level entity of the current Quartus project .The user can use this   
+// testbench to simulate his design using a third-party simulation tool .       
+// *****************************************************************************
+// Generated on "10/30/2025 15:43:16"
+                                                                        
+// Verilog Self-Checking Test Bench (with test vectors) for design :    I2C
+// 
+// Simulation tool : 3rd Party
+// 
+
+`timescale 1 ps/ 1 ps
+module I2C_vlg_sample_tst(
+	reset,
+	SCL,
+	SDA,
+	sampler_tx
+);
+input  reset;
+input  SCL;
+input  SDA;
+output sampler_tx;
+
+reg sample;
+time current_time;
+always @(reset or SCL or SDA)
+                                                                                
+begin                                                 
+ if ($realtime > 0)                                   
+ begin                                                
+	if ($realtime == 0 || $realtime != current_time)  
+	begin									          
+		if (sample === 1'bx)                          
+			sample = 0;                               
+		else                                          
+			sample = ~sample;                         
+	end										          
+	current_time = $realtime;					      
+ end                                                  
+end                                                   
+
+assign sampler_tx = sample;
+endmodule
+
+module I2C_vlg_check_tst (
+	DATO_RD,
+	DIRECCION,
+	salida_ack,
+	z,
+	sampler_rx
+);
+input [6:0] DATO_RD;
+input [6:0] DIRECCION;
+input  salida_ack;
+input [2:0] z;
+input sampler_rx;
+
+reg [6:0] DATO_RD_expected;
+reg [6:0] DIRECCION_expected;
+reg  salida_ack_expected;
+reg [2:0] z_expected;
+
+reg [6:0] DATO_RD_prev;
+reg [6:0] DIRECCION_prev;
+reg  salida_ack_prev;
+reg [2:0] z_prev;
+
+reg [6:0] DATO_RD_expected_prev;
+reg [6:0] DIRECCION_expected_prev;
+reg  salida_ack_expected_prev;
+reg [2:0] z_expected_prev;
+
+reg [6:0] last_DATO_RD_exp;
+reg [6:0] last_DIRECCION_exp;
+reg  last_salida_ack_exp;
+reg [2:0] last_z_exp;
+
+reg trigger;
+
+integer i;
+integer nummismatches;
+
+reg [1:4] on_first_change ;
+
+
+initial
+begin
+trigger = 0;
+i = 0;
+nummismatches = 0;
+on_first_change = 4'b1;
+end
+
+// update real /o prevs
+
+always @(trigger)
+begin
+	DATO_RD_prev = DATO_RD;
+	DIRECCION_prev = DIRECCION;
+	salida_ack_prev = salida_ack;
+	z_prev = z;
+end
+
+// update expected /o prevs
+
+always @(trigger)
+begin
+	DATO_RD_expected_prev = DATO_RD_expected;
+	DIRECCION_expected_prev = DIRECCION_expected;
+	salida_ack_expected_prev = salida_ack_expected;
+	z_expected_prev = z_expected;
+end
+
+
+// expected DATO_RD[ 6 ]
+initial
+begin
+	DATO_RD_expected[6] = 1'bX;
+end 
+// expected DATO_RD[ 5 ]
+initial
+begin
+	DATO_RD_expected[5] = 1'bX;
+end 
+// expected DATO_RD[ 4 ]
+initial
+begin
+	DATO_RD_expected[4] = 1'bX;
+end 
+// expected DATO_RD[ 3 ]
+initial
+begin
+	DATO_RD_expected[3] = 1'bX;
+end 
+// expected DATO_RD[ 2 ]
+initial
+begin
+	DATO_RD_expected[2] = 1'bX;
+end 
+// expected DATO_RD[ 1 ]
+initial
+begin
+	DATO_RD_expected[1] = 1'bX;
+end 
+// expected DATO_RD[ 0 ]
+initial
+begin
+	DATO_RD_expected[0] = 1'bX;
+end 
+// expected DIRECCION[ 6 ]
+initial
+begin
+	DIRECCION_expected[6] = 1'bX;
+end 
+// expected DIRECCION[ 5 ]
+initial
+begin
+	DIRECCION_expected[5] = 1'bX;
+end 
+// expected DIRECCION[ 4 ]
+initial
+begin
+	DIRECCION_expected[4] = 1'bX;
+end 
+// expected DIRECCION[ 3 ]
+initial
+begin
+	DIRECCION_expected[3] = 1'bX;
+end 
+// expected DIRECCION[ 2 ]
+initial
+begin
+	DIRECCION_expected[2] = 1'bX;
+end 
+// expected DIRECCION[ 1 ]
+initial
+begin
+	DIRECCION_expected[1] = 1'bX;
+end 
+// expected DIRECCION[ 0 ]
+initial
+begin
+	DIRECCION_expected[0] = 1'bX;
+end 
+// expected z[ 2 ]
+initial
+begin
+	z_expected[2] = 1'bX;
+end 
+// expected z[ 1 ]
+initial
+begin
+	z_expected[1] = 1'bX;
+end 
+// expected z[ 0 ]
+initial
+begin
+	z_expected[0] = 1'bX;
+end 
+
+// expected salida_ack
+initial
+begin
+	salida_ack_expected = 1'bX;
+end 
+// generate trigger
+always @(DATO_RD_expected or DATO_RD or DIRECCION_expected or DIRECCION or salida_ack_expected or salida_ack or z_expected or z)
+begin
+	trigger <= ~trigger;
+end
+
+always @(posedge sampler_rx or negedge sampler_rx)
+begin
+`ifdef debug_tbench
+	$display("Scanning pattern %d @time = %t",i,$realtime );
+	i = i + 1;
+	$display("| expected DATO_RD = %b | expected DIRECCION = %b | expected salida_ack = %b | expected z = %b | ",DATO_RD_expected_prev,DIRECCION_expected_prev,salida_ack_expected_prev,z_expected_prev);
+	$display("| real DATO_RD = %b | real DIRECCION = %b | real salida_ack = %b | real z = %b | ",DATO_RD_prev,DIRECCION_prev,salida_ack_prev,z_prev);
+`endif
+	if (
+		( DATO_RD_expected_prev[0] !== 1'bx ) && ( DATO_RD_prev[0] !== DATO_RD_expected_prev[0] )
+		&& ((DATO_RD_expected_prev[0] !== last_DATO_RD_exp[0]) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DATO_RD[0] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DATO_RD_expected_prev);
+		$display ("     Real value = %b", DATO_RD_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_DATO_RD_exp[0] = DATO_RD_expected_prev[0];
+	end
+	if (
+		( DATO_RD_expected_prev[1] !== 1'bx ) && ( DATO_RD_prev[1] !== DATO_RD_expected_prev[1] )
+		&& ((DATO_RD_expected_prev[1] !== last_DATO_RD_exp[1]) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DATO_RD[1] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DATO_RD_expected_prev);
+		$display ("     Real value = %b", DATO_RD_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_DATO_RD_exp[1] = DATO_RD_expected_prev[1];
+	end
+	if (
+		( DATO_RD_expected_prev[2] !== 1'bx ) && ( DATO_RD_prev[2] !== DATO_RD_expected_prev[2] )
+		&& ((DATO_RD_expected_prev[2] !== last_DATO_RD_exp[2]) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DATO_RD[2] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DATO_RD_expected_prev);
+		$display ("     Real value = %b", DATO_RD_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_DATO_RD_exp[2] = DATO_RD_expected_prev[2];
+	end
+	if (
+		( DATO_RD_expected_prev[3] !== 1'bx ) && ( DATO_RD_prev[3] !== DATO_RD_expected_prev[3] )
+		&& ((DATO_RD_expected_prev[3] !== last_DATO_RD_exp[3]) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DATO_RD[3] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DATO_RD_expected_prev);
+		$display ("     Real value = %b", DATO_RD_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_DATO_RD_exp[3] = DATO_RD_expected_prev[3];
+	end
+	if (
+		( DATO_RD_expected_prev[4] !== 1'bx ) && ( DATO_RD_prev[4] !== DATO_RD_expected_prev[4] )
+		&& ((DATO_RD_expected_prev[4] !== last_DATO_RD_exp[4]) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DATO_RD[4] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DATO_RD_expected_prev);
+		$display ("     Real value = %b", DATO_RD_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_DATO_RD_exp[4] = DATO_RD_expected_prev[4];
+	end
+	if (
+		( DATO_RD_expected_prev[5] !== 1'bx ) && ( DATO_RD_prev[5] !== DATO_RD_expected_prev[5] )
+		&& ((DATO_RD_expected_prev[5] !== last_DATO_RD_exp[5]) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DATO_RD[5] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DATO_RD_expected_prev);
+		$display ("     Real value = %b", DATO_RD_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_DATO_RD_exp[5] = DATO_RD_expected_prev[5];
+	end
+	if (
+		( DATO_RD_expected_prev[6] !== 1'bx ) && ( DATO_RD_prev[6] !== DATO_RD_expected_prev[6] )
+		&& ((DATO_RD_expected_prev[6] !== last_DATO_RD_exp[6]) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DATO_RD[6] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DATO_RD_expected_prev);
+		$display ("     Real value = %b", DATO_RD_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_DATO_RD_exp[6] = DATO_RD_expected_prev[6];
+	end
+	if (
+		( DIRECCION_expected_prev[0] !== 1'bx ) && ( DIRECCION_prev[0] !== DIRECCION_expected_prev[0] )
+		&& ((DIRECCION_expected_prev[0] !== last_DIRECCION_exp[0]) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DIRECCION[0] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DIRECCION_expected_prev);
+		$display ("     Real value = %b", DIRECCION_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_DIRECCION_exp[0] = DIRECCION_expected_prev[0];
+	end
+	if (
+		( DIRECCION_expected_prev[1] !== 1'bx ) && ( DIRECCION_prev[1] !== DIRECCION_expected_prev[1] )
+		&& ((DIRECCION_expected_prev[1] !== last_DIRECCION_exp[1]) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DIRECCION[1] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DIRECCION_expected_prev);
+		$display ("     Real value = %b", DIRECCION_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_DIRECCION_exp[1] = DIRECCION_expected_prev[1];
+	end
+	if (
+		( DIRECCION_expected_prev[2] !== 1'bx ) && ( DIRECCION_prev[2] !== DIRECCION_expected_prev[2] )
+		&& ((DIRECCION_expected_prev[2] !== last_DIRECCION_exp[2]) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DIRECCION[2] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DIRECCION_expected_prev);
+		$display ("     Real value = %b", DIRECCION_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_DIRECCION_exp[2] = DIRECCION_expected_prev[2];
+	end
+	if (
+		( DIRECCION_expected_prev[3] !== 1'bx ) && ( DIRECCION_prev[3] !== DIRECCION_expected_prev[3] )
+		&& ((DIRECCION_expected_prev[3] !== last_DIRECCION_exp[3]) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DIRECCION[3] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DIRECCION_expected_prev);
+		$display ("     Real value = %b", DIRECCION_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_DIRECCION_exp[3] = DIRECCION_expected_prev[3];
+	end
+	if (
+		( DIRECCION_expected_prev[4] !== 1'bx ) && ( DIRECCION_prev[4] !== DIRECCION_expected_prev[4] )
+		&& ((DIRECCION_expected_prev[4] !== last_DIRECCION_exp[4]) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DIRECCION[4] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DIRECCION_expected_prev);
+		$display ("     Real value = %b", DIRECCION_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_DIRECCION_exp[4] = DIRECCION_expected_prev[4];
+	end
+	if (
+		( DIRECCION_expected_prev[5] !== 1'bx ) && ( DIRECCION_prev[5] !== DIRECCION_expected_prev[5] )
+		&& ((DIRECCION_expected_prev[5] !== last_DIRECCION_exp[5]) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DIRECCION[5] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DIRECCION_expected_prev);
+		$display ("     Real value = %b", DIRECCION_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_DIRECCION_exp[5] = DIRECCION_expected_prev[5];
+	end
+	if (
+		( DIRECCION_expected_prev[6] !== 1'bx ) && ( DIRECCION_prev[6] !== DIRECCION_expected_prev[6] )
+		&& ((DIRECCION_expected_prev[6] !== last_DIRECCION_exp[6]) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port DIRECCION[6] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", DIRECCION_expected_prev);
+		$display ("     Real value = %b", DIRECCION_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_DIRECCION_exp[6] = DIRECCION_expected_prev[6];
+	end
+	if (
+		( salida_ack_expected_prev !== 1'bx ) && ( salida_ack_prev !== salida_ack_expected_prev )
+		&& ((salida_ack_expected_prev !== last_salida_ack_exp) ||
+			on_first_change[3])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port salida_ack :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", salida_ack_expected_prev);
+		$display ("     Real value = %b", salida_ack_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[3] = 1'b0;
+		last_salida_ack_exp = salida_ack_expected_prev;
+	end
+	if (
+		( z_expected_prev[0] !== 1'bx ) && ( z_prev[0] !== z_expected_prev[0] )
+		&& ((z_expected_prev[0] !== last_z_exp[0]) ||
+			on_first_change[4])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port z[0] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", z_expected_prev);
+		$display ("     Real value = %b", z_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[4] = 1'b0;
+		last_z_exp[0] = z_expected_prev[0];
+	end
+	if (
+		( z_expected_prev[1] !== 1'bx ) && ( z_prev[1] !== z_expected_prev[1] )
+		&& ((z_expected_prev[1] !== last_z_exp[1]) ||
+			on_first_change[4])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port z[1] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", z_expected_prev);
+		$display ("     Real value = %b", z_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[4] = 1'b0;
+		last_z_exp[1] = z_expected_prev[1];
+	end
+	if (
+		( z_expected_prev[2] !== 1'bx ) && ( z_prev[2] !== z_expected_prev[2] )
+		&& ((z_expected_prev[2] !== last_z_exp[2]) ||
+			on_first_change[4])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port z[2] :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", z_expected_prev);
+		$display ("     Real value = %b", z_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[4] = 1'b0;
+		last_z_exp[2] = z_expected_prev[2];
+	end
+
+	trigger <= ~trigger;
+end
+initial 
+
+begin 
+$timeformat(-12,3," ps",6);
+#1000000;
+if (nummismatches > 0)
+	$display ("%d mismatched vectors : Simulation failed !",nummismatches);
+else
+	$display ("Simulation passed !");
+$finish;
+end 
+endmodule
+
+module I2C_vlg_vec_tst();
+// constants                                           
+// general purpose registers
+reg reset;
+reg SCL;
+reg SDA;
+// wires                                               
+wire [6:0] DATO_RD;
+wire [6:0] DIRECCION;
+wire salida_ack;
+wire [2:0] z;
+
+wire sampler;                             
+
+// assign statements (if any)                          
+I2C i1 (
+// port map - connection between master ports and signals/registers   
+	.DATO_RD(DATO_RD),
+	.DIRECCION(DIRECCION),
+	.reset(reset),
+	.salida_ack(salida_ack),
+	.SCL(SCL),
+	.SDA(SDA),
+	.z(z)
+);
+
+// SCL
+initial
+begin
+	repeat(99)
+	begin
+		SCL = 1'b0;
+		SCL = #5000 1'b1;
+		# 5000;
+	end
+	SCL = 1'b0;
+end 
+
+// SDA
+initial
+begin
+	SDA = 1'b1;
+	SDA = #110000 1'b0;
+	SDA = #10000 1'b1;
+	SDA = #10000 1'b0;
+	SDA = #50000 1'b1;
+	SDA = #10000 1'b0;
+	SDA = #10000 1'b1;
+	SDA = #140000 1'b0;
+	SDA = #10000 1'b1;
+	SDA = #10000 1'b0;
+	SDA = #20000 1'b1;
+	SDA = #10000 1'b0;
+	SDA = #20000 1'b1;
+	SDA = #10000 1'b0;
+	SDA = #10000 1'b1;
+	SDA = #20000 1'b0;
+	SDA = #20000 1'b1;
+	SDA = #520000 1'b0;
+end 
+
+// reset
+initial
+begin
+	reset = 1'b1;
+	reset = #50000 1'b0;
+end 
+
+I2C_vlg_sample_tst tb_sample (
+	.reset(reset),
+	.SCL(SCL),
+	.SDA(SDA),
+	.sampler_tx(sampler)
+);
+
+I2C_vlg_check_tst tb_out(
+	.DATO_RD(DATO_RD),
+	.DIRECCION(DIRECCION),
+	.salida_ack(salida_ack),
+	.z(z),
+	.sampler_rx(sampler)
+);
+endmodule
+

@@ -1,0 +1,23 @@
+|Parte_E
+reset => reg_fstate.D2.OUTPUTSELECT
+reset => reg_fstate.D5.OUTPUTSELECT
+reset => reg_fstate.D6.OUTPUTSELECT
+reset => reg_fstate.D1.OUTPUTSELECT
+reset => reg_fstate.D4.OUTPUTSELECT
+reset => reg_fstate.D7.OUTPUTSELECT
+reset => reg_fstate.D3.OUTPUTSELECT
+reset => Z3.OUTPUTSELECT
+reset => Z2.OUTPUTSELECT
+reset => Z1.OUTPUTSELECT
+reset => Z0.OUTPUTSELECT
+clock => fstate~1.DATAIN
+X => reg_fstate.DATAB
+X => reg_fstate.DATAB
+X => reg_fstate.DATAB
+X => reg_fstate.DATAB
+Z3 <= Z3.DB_MAX_OUTPUT_PORT_TYPE
+Z2 <= Z2.DB_MAX_OUTPUT_PORT_TYPE
+Z1 <= Z1.DB_MAX_OUTPUT_PORT_TYPE
+Z0 <= Z0.DB_MAX_OUTPUT_PORT_TYPE
+
+

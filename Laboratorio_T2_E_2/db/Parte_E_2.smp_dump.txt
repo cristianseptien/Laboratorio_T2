@@ -1,0 +1,10 @@
+
+State Machine - |Parte_E_2|state
+Name state.d7 state.d6 state.d5 state.d4 state.d3 state.d2 state.d1 
+state.d1 0 0 0 0 0 0 0 
+state.d2 0 0 0 0 0 1 1 
+state.d3 0 0 0 0 1 0 1 
+state.d4 0 0 0 1 0 0 1 
+state.d5 0 0 1 0 0 0 1 
+state.d6 0 1 0 0 0 0 1 
+state.d7 1 0 0 0 0 0 1 

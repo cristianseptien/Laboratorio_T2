@@ -1,0 +1,165 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_E_2\simulation\qsim
+vI2C
+Z1 !s100 5hSPLkeI5IeNkVM0AXWB]2
+Z2 I;38V7e]Ug5;QMd3ml:UOR1
+Z3 VQcGT15jdKb`4O;X54]3NH3
+Z4 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PF\simulation\qsim
+Z5 w1761849797
+Z6 8Parte_E_2.vo
+Z7 FParte_E_2.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|Parte_E_2.vo|
+Z10 o-work work -O0
+Z11 n@i2@c
+!i10b 1
+!s85 0
+Z12 !s108 1761849797.897000
+Z13 !s107 Parte_E_2.vo|
+!s101 -O0
+vI2C_vlg_check_tst
+!i10b 1
+Z14 !s100 6_JC9T5>n`7nl@LNz4[Wj0
+Z15 Iz:aQBfQMjDzCTFfVG;hm20
+Z16 VOcGDz876K1Nf5bzU<zgOW3
+R4
+Z17 w1761849796
+Z18 8Parte_E_2.vt
+Z19 FParte_E_2.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z20 !s108 1761849798.004000
+Z21 !s107 Parte_E_2.vt|
+Z22 !s90 -work|work|Parte_E_2.vt|
+!s101 -O0
+R10
+Z23 n@i2@c_vlg_check_tst
+vI2C_vlg_sample_tst
+!i10b 1
+Z24 !s100 CRXkK]<NHfVQNVB90dKkD2
+Z25 I6N2Uo^R>WEXbc?G5lSD8b1
+Z26 VfjjWjfRbgOOO]BC^NXS751
+R4
+R17
+R18
+R19
+L0 29
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z27 n@i2@c_vlg_sample_tst
+vI2C_vlg_vec_tst
+!i10b 1
+Z28 !s100 ZgVATR^2m?lGFdbVkkHzY3
+Z29 ISJ45Q6OA947aj3ig>_I8T0
+Z30 V3^MS>BeTK8VjNIo]9SaD[1
+R4
+R17
+R18
+R19
+Z31 L0 486
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z32 n@i2@c_vlg_vec_tst
+vParte_E_2
+Z33 !s100 g9`;R9eKj=^]d8z:=9W`d3
+Z34 IZb`lV<UBJSh[?RN_:YD2D2
+Z35 V^FH@6?f4DALj>cPUkX[Iz3
+Z36 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Com_I2C\simulation\qsim
+Z37 w1761522916
+R6
+R7
+L0 31
+R8
+r1
+31
+R9
+R10
+Z38 n@parte_@e_2
+Z39 !s108 1761522916.827000
+R13
+!i10b 1
+!s85 0
+!s101 -O0
+vParte_E_2_vlg_check_tst
+Z40 !s100 `4a^Go9Mb]o32J1iNg_]C2
+Z41 IVP0lY0I`k8Be`T_UH7d9z1
+Z42 VfRYEI_1Y4J9`QzR`O]0750
+R36
+Z43 w1761522915
+R18
+R19
+L0 61
+R8
+r1
+31
+Z44 !s108 1761522916.913000
+Z45 !s107 Parte_E_2.vt|
+R22
+R10
+Z46 n@parte_@e_2_vlg_check_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vParte_E_2_vlg_sample_tst
+Z47 !s100 6zHWPRPQP1H^nTW7@@`I?0
+Z48 InW8J4HV@XiUhWiT3@H^Z60
+Z49 VCYBPYKmM?OnWKVo3`Hk@V0
+R36
+R43
+R18
+R19
+L0 29
+R8
+r1
+31
+R44
+R45
+R22
+R10
+Z50 n@parte_@e_2_vlg_sample_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vParte_E_2_vlg_vec_tst
+Z51 IMC>d[kWeHUJ3eo`AdaE>L2
+Z52 V6o^Z:_eIEZzVz96kgnVDU1
+R36
+R43
+R18
+R19
+Z53 L0 213
+R8
+r1
+31
+R44
+R45
+R22
+R10
+Z54 n@parte_@e_2_vlg_vec_tst
+Z55 !s100 @VLC]l5hBma6PVFC4n1Xd2
+!i10b 1
+!s85 0
+!s101 -O0

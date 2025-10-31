@@ -1,0 +1,8 @@
+
+State Machine - |I2C|state
+Name state.G_dat state.ACK state.R_W state.G_dir state.OSC 
+state.OSC 0 0 0 0 0 
+state.G_dir 0 0 0 1 1 
+state.R_W 0 0 1 0 1 
+state.ACK 0 1 0 0 1 
+state.G_dat 1 0 0 0 1 

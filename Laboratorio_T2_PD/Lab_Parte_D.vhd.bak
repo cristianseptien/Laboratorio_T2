@@ -1,0 +1,13 @@
+--Laboratorio FPGA parte D:
+Library ieee;
+use iee.std_logic_1164.all;
+
+entity Lab_Parte_D is
+port(A,B: IN unsigned;C,D: IN signed;Q1: OUT unsigned;Q2: OUT signed);
+end Lab_Parte_D;
+
+Architecture MUL of Lab_Parte_D is
+begin
+Q1<=A*B;
+Q2<=C*D;
+end MUL;

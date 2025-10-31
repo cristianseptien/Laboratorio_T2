@@ -1,0 +1,145 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2\simulation\qsim
+vBlock2_vlg_check_tst
+Z1 !s100 C2QzHi`I80NY;U`UE<oN53
+Z2 I>d;75ZU6W;0h]ZBfGzCl00
+Z3 VOk8:>j>K83>D3Ja69ke8K0
+Z4 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PA\simulation\qsim
+Z5 w1761845212
+Z6 8Laboratorio_FPGA.vt
+Z7 FLaboratorio_FPGA.vt
+L0 61
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s108 1761845213.931000
+Z10 !s107 Laboratorio_FPGA.vt|
+Z11 !s90 -work|work|Laboratorio_FPGA.vt|
+Z12 o-work work -O0
+Z13 n@block2_vlg_check_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vBlock2_vlg_sample_tst
+Z14 !s100 jg`U5QBlZZ1XKH1N0o4:J2
+Z15 I@`Fi=YkE6:QZ1Q9II3<2J0
+Z16 V0ggf]EKcUKo4833Wl2VJ22
+R4
+R5
+R6
+R7
+L0 29
+R8
+r1
+31
+R9
+R10
+R11
+R12
+Z17 n@block2_vlg_sample_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vBlock2_vlg_vec_tst
+Z18 IAgY^QGn?ekzo<lRNRHiPP2
+Z19 VniRYiKO^Dm>FO`M@4a0Mg1
+R4
+R5
+R6
+R7
+Z20 L0 183
+R8
+r1
+31
+R9
+R10
+R11
+R12
+Z21 n@block2_vlg_vec_tst
+Z22 !s100 CYfe<N<PX9PIzFBzcbYM=1
+!i10b 1
+!s85 0
+!s101 -O0
+vLaboratorio_FPGA
+Z23 !s100 l89zYVDSZnMh1aVl38NoB0
+Z24 IPo5Qfz5Ed]1fN_j]^L7Xl0
+Z25 VShBkW7]@N07GX2A2n`4IW0
+R4
+Z26 w1760790247
+Z27 8Laboratorio_FPGA.vo
+Z28 FLaboratorio_FPGA.vo
+L0 31
+R8
+r1
+31
+Z29 !s90 -work|work|Laboratorio_FPGA.vo|
+R12
+Z30 n@laboratorio_@f@p@g@a
+!i10b 1
+!s85 0
+Z31 !s108 1761845411.511000
+Z32 !s107 Laboratorio_FPGA.vo|
+!s101 -O0
+vLaboratorio_FPGA_vlg_check_tst
+!i10b 1
+Z33 !s100 G9bMnQ?m<di@GQU0OPXkC0
+Z34 In:iBlNVGFSl^eSmK_FEXB3
+Z35 Vbab;4dIKGhFA8>OAToMTH1
+R4
+Z36 w1761845410
+R6
+R7
+L0 61
+R8
+r1
+!s85 0
+31
+Z37 !s108 1761845411.570000
+Z38 !s107 Laboratorio_FPGA.vt|
+R11
+!s101 -O0
+R12
+Z39 n@laboratorio_@f@p@g@a_vlg_check_tst
+vLaboratorio_FPGA_vlg_sample_tst
+!i10b 1
+Z40 !s100 dd`lz>d`[lDRK67nDhCOb0
+Z41 IGVh3OfE_O;7OASYdo_mCE0
+Z42 Vn<TKWHhNm]F>YC6oF316V0
+R4
+R36
+R6
+R7
+L0 29
+R8
+r1
+!s85 0
+31
+R37
+R38
+R11
+!s101 -O0
+R12
+Z43 n@laboratorio_@f@p@g@a_vlg_sample_tst
+vLaboratorio_FPGA_vlg_vec_tst
+!i10b 1
+!s100 7bRFV;FDW`L3=3<P9ZJZ<1
+ILH5>6545iS^S9j>^U3]1L3
+Z44 VOTF_aD8n_YG2L_362]ZnF1
+R4
+R36
+R6
+R7
+R20
+R8
+r1
+!s85 0
+31
+R37
+R38
+R11
+!s101 -O0
+R12
+Z45 n@laboratorio_@f@p@g@a_vlg_vec_tst

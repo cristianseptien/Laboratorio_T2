@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PE\simulation\qsim
+vParte_E
+Z1 !s100 2Ca@2OcD7D1F?hDn]4lZ=3
+Z2 IM2_S_7Ola6GR>VX[OJ[Cg1
+Z3 Vg_Ci0PScVW]k5N:Y>3lPW2
+Z4 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PE_1\simulation\qsim
+Z5 w1761347603
+Z6 8Lab_Parte_E.vo
+Z7 FLab_Parte_E.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|Lab_Parte_E.vo|
+Z10 o-work work -O0
+Z11 n@parte_@e
+!i10b 1
+!s85 0
+Z12 !s108 1761849394.201000
+Z13 !s107 Lab_Parte_E.vo|
+!s101 -O0
+vParte_E_vlg_check_tst
+!i10b 1
+Z14 !s100 6G=fF;DPH5]PZMHBM@];;0
+Z15 I5^if8<:BB;lIhN;h;Tn>W1
+Z16 VkL4M`0jzGYlmRJN=91eg21
+R4
+Z17 w1761849392
+Z18 8Lab_Parte_E.vt
+Z19 FLab_Parte_E.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z20 !s108 1761849394.277000
+Z21 !s107 Lab_Parte_E.vt|
+Z22 !s90 -work|work|Lab_Parte_E.vt|
+!s101 -O0
+R10
+Z23 n@parte_@e_vlg_check_tst
+vParte_E_vlg_sample_tst
+!i10b 1
+Z24 !s100 Ani7onYKCPZ5WnQT[GAc;0
+Z25 I2N^h56RaV]zBQ@VbeS=Dk0
+Z26 VLF6<01U=U@oi1mbh4=g<<1
+R4
+R17
+R18
+R19
+L0 29
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z27 n@parte_@e_vlg_sample_tst
+vParte_E_vlg_vec_tst
+!i10b 1
+Z28 !s100 JhIn91U2`g9`RPSY]^Jz@3
+Z29 I`b7TV0?d>^^3`1=L4OkE:2
+Z30 VF5787;g[bW`=B;C6J7XKd1
+R4
+R17
+R18
+R19
+Z31 L0 237
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z32 n@parte_@e_vlg_vec_tst
