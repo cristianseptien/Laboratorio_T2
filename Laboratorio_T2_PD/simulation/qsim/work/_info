@@ -8,7 +8,7 @@ Z1 !s100 cDMi4UW<:75gLI=H8@`_90
 Z2 I_H<Dj<]5cc5>0`]`Q=JJm0
 Z3 VJj^?OcMjF_9SY@GCmm0>j1
 Z4 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PD\simulation\qsim
-Z5 w1761849089
+Z5 w1762205230
 Z6 8Parte_D.vo
 Z7 FParte_D.vo
 L0 31
@@ -20,7 +20,7 @@ Z10 o-work work -O0
 Z11 n@lab_@parte_@d
 !i10b 1
 !s85 0
-Z12 !s108 1761849090.123000
+Z12 !s108 1762205230.849000
 Z13 !s107 Parte_D.vo|
 !s101 -O0
 vLab_Parte_D_vlg_check_tst
@@ -29,7 +29,7 @@ Z14 !s100 6G>h_@^^1<hF:;2l[WQP02
 Z15 ISXI_BYY?DSCXX8gO?<UWd3
 Z16 VhDH[@a^;m_P;i9<^F8FL=1
 R4
-Z17 w1761849088
+Z17 w1762205229
 Z18 8Parte_D.vt
 Z19 FParte_D.vt
 L0 63
@@ -37,7 +37,7 @@ R8
 r1
 !s85 0
 31
-Z20 !s108 1761849090.244000
+Z20 !s108 1762205230.949000
 Z21 !s107 Parte_D.vt|
 Z22 !s90 -work|work|Parte_D.vt|
 !s101 -O0
@@ -65,14 +65,14 @@ R10
 Z27 n@lab_@parte_@d_vlg_sample_tst
 vLab_Parte_D_vlg_vec_tst
 !i10b 1
-!s100 LjJ`fQGUK8jELKNaV:=:41
-I0gm4`5dOI61ZaDIc@TM@e3
-Z28 Vz3]GmHQ[@_hzW7BBn0kMb3
+Z28 !s100 LjJ`fQGUK8jELKNaV:=:41
+Z29 I0gm4`5dOI61ZaDIc@TM@e3
+Z30 Vz3]GmHQ[@_hzW7BBn0kMb3
 R4
 R17
 R18
 R19
-Z29 L0 291
+Z31 L0 291
 R8
 r1
 !s85 0
@@ -82,4 +82,4 @@ R21
 R22
 !s101 -O0
 R10
-Z30 n@lab_@parte_@d_vlg_vec_tst
+Z32 n@lab_@parte_@d_vlg_vec_tst

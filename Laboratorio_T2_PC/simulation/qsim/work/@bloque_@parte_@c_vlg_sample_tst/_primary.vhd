@@ -6,6 +6,7 @@ entity Bloque_Parte_C_vlg_sample_tst is
         A1              : in     vl_logic;
         B0              : in     vl_logic;
         B1              : in     vl_logic;
+        CLK             : in     vl_logic;
         sampler_tx      : out    vl_logic
     );
 end Bloque_Parte_C_vlg_sample_tst;

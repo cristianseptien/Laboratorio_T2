@@ -18,7 +18,7 @@
 // the top level entity of the current Quartus project .The user can use this   
 // testbench to simulate his design using a third-party simulation tool .       
 // *****************************************************************************
-// Generated on "10/30/2025 15:25:48"
+// Generated on "11/03/2025 18:26:18"
                                                                         
 // Verilog Self-Checking Test Bench (with test vectors) for design :    Bloque_Parte_C
 // 
@@ -31,17 +31,19 @@ module Bloque_Parte_C_vlg_sample_tst(
 	A1,
 	B0,
 	B1,
+	CLK,
 	sampler_tx
 );
 input  A0;
 input  A1;
 input  B0;
 input  B1;
+input  CLK;
 output sampler_tx;
 
 reg sample;
 time current_time;
-always @(A0 or A1 or B0 or B1)
+always @(A0 or A1 or B0 or B1 or CLK)
                                                                                 
 begin                                                 
  if ($realtime > 0)                                   
@@ -243,6 +245,7 @@ reg A0;
 reg A1;
 reg B0;
 reg B1;
+reg CLK;
 // wires                                               
 wire M0;
 wire M1;
@@ -258,6 +261,7 @@ Bloque_Parte_C i1 (
 	.A1(A1),
 	.B0(B0),
 	.B1(B1),
+	.CLK(CLK),
 	.M0(M0),
 	.M1(M1),
 	.M2(M2),
@@ -267,19 +271,23 @@ Bloque_Parte_C i1 (
 // A0
 initial
 begin
+	repeat(3)
+	begin
+		A0 = 1'b0;
+		A0 = #160000 1'b1;
+		# 160000;
+	end
 	A0 = 1'b0;
-	A0 = #80000 1'b1;
-	A0 = #80000 1'b0;
 end 
 
 // A1
 initial
 begin
-	repeat(2)
+	repeat(6)
 	begin
 		A1 = 1'b0;
-		A1 = #40000 1'b1;
-		# 40000;
+		A1 = #80000 1'b1;
+		# 80000;
 	end
 	A1 = 1'b0;
 end 
@@ -287,25 +295,29 @@ end
 // B0
 initial
 begin
-	repeat(4)
+	repeat(12)
 	begin
 		B0 = 1'b0;
-		B0 = #20000 1'b1;
-		# 20000;
+		B0 = #40000 1'b1;
+		# 40000;
 	end
 	B0 = 1'b0;
 end 
 
 // B1
-initial
+always
 begin
-	repeat(8)
-	begin
-		B1 = 1'b0;
-		B1 = #10000 1'b1;
-		# 10000;
-	end
 	B1 = 1'b0;
+	B1 = #20000 1'b1;
+	#20000;
+end 
+
+// CLK
+always
+begin
+	CLK = 1'b0;
+	CLK = #5000 1'b1;
+	#5000;
 end 
 
 Bloque_Parte_C_vlg_sample_tst tb_sample (
@@ -313,6 +325,7 @@ Bloque_Parte_C_vlg_sample_tst tb_sample (
 	.A1(A1),
 	.B0(B0),
 	.B1(B1),
+	.CLK(CLK),
 	.sampler_tx(sampler)
 );
 

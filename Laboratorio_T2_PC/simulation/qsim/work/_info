@@ -4,82 +4,82 @@ K3
 cModel Technology
 Z0 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PC\simulation\qsim
 vBloque_Parte_C
-Z1 I53zOAG^cI]YS5HWL1e94@3
-Z2 V2W@cT4n6SPoR?Ea42CEi81
-Z3 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PC\simulation\qsim
-Z4 w1761848748
-Z5 8Parte_C.vo
-Z6 FParte_C.vo
+Z1 !s100 >1Gh]lnXKOE;DXGiRQZ0e2
+Z2 IXihT3XV^^1VMo^>@21c390
+Z3 Vc42EbX4RIGU;dC_^W^abH3
+Z4 dC:\Users\crist\Documents\academico\Tecnicas y dispositivos digitales 2\Proyectos_Quartus_2\Laboratorio_T2_PC\simulation\qsim
+Z5 w1762205179
+Z6 8Parte_C.vo
+Z7 FParte_C.vo
 L0 31
-Z7 OV;L;10.1d;51
+Z8 OV;L;10.1d;51
 r1
 31
-Z8 !s90 -work|work|Parte_C.vo|
-Z9 o-work work -O0
-Z10 n@bloque_@parte_@c
+Z9 !s90 -work|work|Parte_C.vo|
+Z10 o-work work -O0
+Z11 n@bloque_@parte_@c
 !i10b 1
-Z11 !s100 C7EV=eW_R1fNX>Zd<;0m<0
 !s85 0
-Z12 !s108 1761848749.442000
+Z12 !s108 1762205180.154000
 Z13 !s107 Parte_C.vo|
 !s101 -O0
 vBloque_Parte_C_vlg_check_tst
 !i10b 1
-!s100 O=;U4^<j<h3U>fUQ^JYmf1
-IY6X^BVHdZTe@Sd:YaX0fz3
-V1Gj4814B1_G^6bAcP]5cU3
-R3
+Z14 !s100 K:AU3:VXgTaH=@4>UbX011
+Z15 I2K6afFS:^]T1hQFXNCXzd1
+Z16 V1Gj4814B1_G^6bAcP]5cU3
 R4
-Z14 8Parte_C.vt
-Z15 FParte_C.vt
-L0 63
-R7
+Z17 w1762205178
+Z18 8Parte_C.vt
+Z19 FParte_C.vt
+L0 65
+R8
 r1
 !s85 0
 31
-Z16 !s108 1761848749.535000
-Z17 !s107 Parte_C.vt|
-Z18 !s90 -work|work|Parte_C.vt|
+Z20 !s108 1762205180.241000
+Z21 !s107 Parte_C.vt|
+Z22 !s90 -work|work|Parte_C.vt|
 !s101 -O0
-R9
-Z19 n@bloque_@parte_@c_vlg_check_tst
+R10
+Z23 n@bloque_@parte_@c_vlg_check_tst
 vBloque_Parte_C_vlg_sample_tst
 !i10b 1
-Z20 !s100 6WVLJ6ci]]Mj?BQ[fcdN23
-Z21 ILI3Xk>la0IMCfD]GU<gC32
-Z22 V8_<QIzM4l9cM0PCbll=@k3
-R3
+Z24 !s100 8d8oH[I46iol[15m]KDG;2
+Z25 IFk:i=zo<6EI<Qe<<;W]4K1
+Z26 VE=[g:7:B9[K7B<d]a0IWZ1
 R4
-R14
-R15
+R17
+R18
+R19
 L0 29
-R7
+R8
 r1
 !s85 0
 31
-R16
-R17
-R18
+R20
+R21
+R22
 !s101 -O0
-R9
-Z23 n@bloque_@parte_@c_vlg_sample_tst
+R10
+Z27 n@bloque_@parte_@c_vlg_sample_tst
 vBloque_Parte_C_vlg_vec_tst
 !i10b 1
-!s100 k3Id<Uh68:be:@Z:k29FQ1
-I3XnbCa:kA;j7oGdGmEGPL0
-Z24 V3YYYLAW1Rgd`k8JONbN;G3
-R3
+Z28 !s100 Cbdd_bCj;b>Kg8WDlJ0IH3
+Z29 IWm4_P34jLaRPGz?=lYFzk3
+Z30 V3YYYLAW1Rgd`k8JONbN;G3
 R4
-R14
-R15
-L0 239
-R7
+R17
+R18
+R19
+Z31 L0 241
+R8
 r1
 !s85 0
 31
-R16
-R17
-R18
+R20
+R21
+R22
 !s101 -O0
-R9
-Z25 n@bloque_@parte_@c_vlg_vec_tst
+R10
+Z32 n@bloque_@parte_@c_vlg_vec_tst

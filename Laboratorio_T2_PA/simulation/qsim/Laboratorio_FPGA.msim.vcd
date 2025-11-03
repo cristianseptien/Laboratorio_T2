@@ -3,7 +3,7 @@ $comment
 		vcd file Laboratorio_FPGA.msim.vcd -direction
 $end
 $date
-	Thu Oct 30 14:30:11 2025
+	Mon Nov 03 18:17:34 2025
 $end
 $version
 	ModelSim Version 10.1d

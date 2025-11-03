@@ -3,7 +3,7 @@ $comment
 		vcd file Parte_D.msim.vcd -direction
 $end
 $date
-	Thu Oct 30 15:31:30 2025
+	Mon Nov 03 18:27:11 2025
 $end
 $version
 	ModelSim Version 10.1d

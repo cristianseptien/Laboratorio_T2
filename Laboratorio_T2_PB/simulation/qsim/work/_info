@@ -80,7 +80,7 @@ R12
 Z30 n@diagrama_@bloque_@parte_@b
 !i10b 1
 !s85 0
-Z31 !s108 1761848416.960000
+Z31 !s108 1762204817.099000
 Z32 !s107 Parte_B.vo|
 !s101 -O0
 vDiagrama_Bloque_Parte_B_vlg_check_tst
@@ -89,7 +89,7 @@ Z33 !s100 <iNdN3Z4K4z>JSoVEY<bI0
 Z34 IVQW]ZW@9GVD@miMH22>3:2
 Z35 V4KIDW5fER;<[KG_RGdGQh2
 R4
-Z36 w1761848415
+Z36 w1762204815
 R6
 R7
 L0 63
@@ -97,7 +97,7 @@ R8
 r1
 !s85 0
 31
-Z37 !s108 1761848417.025000
+Z37 !s108 1762204817.176000
 Z38 !s107 Parte_B.vt|
 R11
 !s101 -O0
@@ -125,9 +125,9 @@ R12
 Z43 n@diagrama_@bloque_@parte_@b_vlg_sample_tst
 vDiagrama_Bloque_Parte_B_vlg_vec_tst
 !i10b 1
-!s100 bNj4iSQlVEX9AF6;oQdXH1
-I8PQEHGIg:HnaST2_6oBKJ2
-Z44 VOAK?dUjP;c4PU=;j6ZZ6A0
+Z44 !s100 bNj4iSQlVEX9AF6;oQdXH1
+Z45 I8PQEHGIg:HnaST2_6oBKJ2
+Z46 VOAK?dUjP;c4PU=;j6ZZ6A0
 R4
 R36
 R6
@@ -142,4 +142,4 @@ R38
 R11
 !s101 -O0
 R12
-Z45 n@diagrama_@bloque_@parte_@b_vlg_vec_tst
+Z47 n@diagrama_@bloque_@parte_@b_vlg_vec_tst

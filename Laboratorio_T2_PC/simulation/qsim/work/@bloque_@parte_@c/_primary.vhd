@@ -3,6 +3,7 @@ use verilog.vl_types.all;
 entity Bloque_Parte_C is
     port(
         M0              : out    vl_logic;
+        CLK             : in     vl_logic;
         B0              : in     vl_logic;
         A0              : in     vl_logic;
         M1              : out    vl_logic;

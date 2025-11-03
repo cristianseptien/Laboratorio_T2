@@ -16,7 +16,7 @@
 // PROGRAM "Quartus II 64-Bit"
 // VERSION "Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
 
-// DATE "10/30/2025 16:25:04"
+// DATE "11/03/2025 18:26:19"
 
 // 
 // Device: Altera EP3C120F780C7 Package FBGA780
@@ -89,14 +89,14 @@ wire \inst1|dffs[0]~feeder_combout ;
 wire \inst|S~combout ;
 wire \inst7|S~0_combout ;
 wire \inst6|S~0_combout ;
-wire [0:0] \inst13|dffs ;
-wire [0:0] \inst2|dffs ;
-wire [0:0] \inst15|dffs ;
 wire [0:0] \inst14|dffs ;
 wire [0:0] \inst1|dffs ;
-wire [0:0] \inst16|dffs ;
-wire [0:0] \inst17|dffs ;
+wire [0:0] \inst13|dffs ;
 wire [0:0] \inst12|dffs ;
+wire [0:0] \inst15|dffs ;
+wire [0:0] \inst17|dffs ;
+wire [0:0] \inst2|dffs ;
+wire [0:0] \inst16|dffs ;
 
 
 // Location: IOOBUF_X0_Y34_N23

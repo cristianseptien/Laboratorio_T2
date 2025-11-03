@@ -18,9 +18,14 @@
 # Loading work.Bloque_Parte_C
 # Loading cycloneiii_ver.cycloneiii_io_obuf
 # Loading cycloneiii_ver.cycloneiii_io_ibuf
+# Loading cycloneiii_ver.cycloneiii_clkctrl
+# Loading cycloneiii_ver.cycloneiii_mux41
+# Loading cycloneiii_ver.cycloneiii_ena_reg
 # Loading cycloneiii_ver.cycloneiii_lcell_comb
+# Loading altera_ver.dffeas
 # Loading work.Bloque_Parte_C_vlg_sample_tst
 # Loading work.Bloque_Parte_C_vlg_check_tst
+# Loading altera_ver.PRIM_GDFF_LOW
 # Simulation passed !
-# ** Note: $finish    : Parte_C.vt(235)
+# ** Note: $finish    : Parte_C.vt(237)
 #    Time: 1 us  Iteration: 0  Instance: /Bloque_Parte_C_vlg_vec_tst/tb_out
